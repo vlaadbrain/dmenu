@@ -12,6 +12,8 @@ static const char *colors[SchemeLast][2] = {
 	/*     fg         bg       */
 	[SchemeNorm] = { "#93a1a1", "#002936" },
 	[SchemeSel] = { "#cb4b16", "#073642" },
+	[SchemeSelHighlight] = { "#ffc978", "#073642" },
+	[SchemeNormHighlight] = { "#ffc978", "#002936" },
 	[SchemeOut] = { "#000000", "#00ffff" },
 };
 /* -l option; if nonzero, dmenu uses vertical list with given number of lines */
